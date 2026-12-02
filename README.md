@@ -1,4 +1,4 @@
-# Rabisco Run — Rabisco Run
+# Rabisco Run
 
 ## 1. Identificação
 
